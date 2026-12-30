@@ -1,0 +1,30 @@
+{
+  "format": "relay-city-channel",
+  "schema": 1,
+  "channel": "preview",
+  "revision": 1,
+  "packs": [
+    {
+      "id": "rc-reader1-validation",
+      "revision": 1,
+      "title": "Relay City • QA preview",
+      "minimum_reader": 1,
+      "bytes": 1096400,
+      "sha256": "3fd1f5ff6d2a0d78b82ae16baac5065c476c0d0f64c8224b920bc31be381f713",
+      "url": "https://github.com/oxieg3n/RelayCity-PUB/releases/download/content-rc-reader1-validation-r1/relay-city-pack.zip",
+      "city_indices": [
+        99001
+      ],
+      "quest_ids": [
+        "rcqa_first",
+        "rcqa_watch"
+      ],
+      "dates": [
+        "2099-01-05",
+        "2099-01-06"
+      ],
+      "published_at": "2026-12-30T14:34:28Z"
+    }
+  ],
+  "published_at": "2026-12-30T14:34:28Z"
+}
