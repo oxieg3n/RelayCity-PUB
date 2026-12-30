@@ -1,0 +1,36 @@
+{
+  "format": "relay-city-channel",
+  "schema": 1,
+  "channel": "live",
+  "revision": 1,
+  "packs": [
+    {
+      "id": "glasswake-study",
+      "revision": 1,
+      "title": "Glasswake",
+      "minimum_reader": 1,
+      "bytes": 1947024,
+      "sha256": "2536886625ff66fce5caeca2f339c6d188bf850c743a55c75f6c0ccc0aaa6294",
+      "url": "https://github.com/oxieg3n/RelayCity-PUB/releases/download/content-glasswake-study-r1/relay-city-pack.zip",
+      "city_indices": [
+        2
+      ],
+      "quest_ids": [
+        "glasswake_heaters",
+        "glasswake_mast",
+        "glasswake_tracks"
+      ],
+      "dates": [
+        "2027-01-18",
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24"
+      ],
+      "published_at": "2026-12-30T15:43:18Z"
+    }
+  ],
+  "published_at": "2026-12-30T15:43:18Z"
+}
