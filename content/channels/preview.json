@@ -2,7 +2,7 @@
   "format": "relay-city-channel",
   "schema": 1,
   "channel": "preview",
-  "revision": 3,
+  "revision": 4,
   "packs": [
     {
       "id": "glasswake-study",
@@ -32,6 +32,23 @@
       "published_at": "2026-12-30T15:41:51Z"
     },
     {
+      "id": "new-year-grid-2027",
+      "revision": 1,
+      "title": "New Year Grid",
+      "minimum_reader": 1,
+      "bytes": 41865,
+      "sha256": "4143a8c74babb2800ce3ac3251e7b29c9bd8c86691aba9b30dd9ef8510bf7952",
+      "url": "https://github.com/oxieg3n/RelayCity-PUB/releases/download/content-new-year-grid-2027-r1/relay-city-pack.zip",
+      "city_indices": [],
+      "quest_ids": [
+        "ny27_countdown_circuit",
+        "ny27_first_light_patrol",
+        "ny27_midnight_switchboard"
+      ],
+      "dates": [],
+      "published_at": "2026-12-30T15:59:05Z"
+    },
+    {
       "id": "rc-reader1-validation",
       "revision": 2,
       "title": "Relay City • QA preview",
@@ -56,5 +73,5 @@
       "published_at": "2026-12-30T14:36:57Z"
     }
   ],
-  "published_at": "2026-12-30T15:41:51Z"
+  "published_at": "2026-12-30T15:59:05Z"
 }
